@@ -1,0 +1,14 @@
+node_modules/
+.venv/
+__pycache__/
+.DS_Store
+.cli
+.lock
+address
+send
+*.log
+*.bin
+*.tgz
+preview.png
+status.json
+paused

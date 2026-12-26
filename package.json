@@ -1,0 +1,21 @@
+{
+  "name": "opencode-minitoo",
+  "version": "0.1.0",
+  "description": "Live OpenCode session dashboard for Divoom MiniToo on macOS",
+  "repository": "github:ntoporcov/opencode-minitoo",
+  "license": "MIT",
+  "os": ["darwin"],
+  "engines": {"node": ">=22"},
+  "scripts": {
+    "setup": "bash setup.sh",
+    "preview": ".venv/bin/python display.py --preview",
+    "devices": "./send --list",
+    "test": "node --test activity.test.js && .venv/bin/python -m unittest test_display"
+  },
+  "files": ["activity.js", "index.js", "display.py", "requirements.txt", "MiniTooTransport.swift", "setup.sh", "LICENSE.transport", "sample.png"],
+  "type": "module",
+  "exports": "./index.js",
+  "dependencies": {
+    "@opencode/plugin": "2.2.5"
+  }
+}
